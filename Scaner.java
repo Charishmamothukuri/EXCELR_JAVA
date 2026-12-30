@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 class Scaner{
     public static void main(String args[]){
-        Scanner sc=new Scanner(System.in);
+        Scanner sc =new Scanner(System.in);
 
         System.out.println("Enter a value:");
 
@@ -29,9 +29,12 @@ class Scaner{
         
         char ch1 = sc.next().charAt(0);
         System.out.println(ch1);
+        sc.nextLine();
 
         String st = sc.nextLine();
         System.out.println(st);
+
+        sc.close();
 
     }
 }
